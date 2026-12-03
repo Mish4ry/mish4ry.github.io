@@ -1,101 +1,24 @@
 # mish4ry.github.io
 
-Personal portfolio of Misha, a computer science student focused on web
-development and cybersecurity.
+Personal portfolio of **Misha**, a 4th-year secondary computer science student in Belgium seeking a cybersecurity internship.
 
-**Status:** a maintenance page is live while version 2 is being built.
+Live site: [https://mish4ry.github.io/](https://mish4ry.github.io/)
 
-## Stack
+## Stack & Design
 
-- Plain HTML5, CSS3 and vanilla JavaScript. No framework, no build step,
-  no dependency.
-- Hosted on GitHub Pages, served from the `main` branch.
+- **Core**: Vanilla HTML5, CSS3, and JavaScript — no frameworks, bundlers, or external CDNs.
+- **Typography**: Self-hosted `Tanker` and `Satoshi` (`woff2` with `font-display: swap`) plus system monospace.
+- **Palette**: Dark surface tones (`#121217`, `#1a1a24`, `#242434`) with Catppuccin Mocha accents (`#a6e3a1`, `#89b4fa`, `#f9e2af`).
 
-## Design
+## Security & Hosting
 
-- Palette: accent colours from [Catppuccin Mocha](https://catppuccin.com/palette)
-  on a dark background.
-- Typography: Tanker (headings), Satoshi (body) and a system monospace stack.
-  Font licences are kept next to the font files.
-
-## Security
-
-Everything is served from the same origin. The Content Security Policy is set
-with a `<meta>` tag on every page:
-
-
-cd "$DL" && ls -A && wc -l 404.html LICENSE
-cat > README.md <<'EOF'
-# mish4ry.github.io
-
-Personal portfolio of Misha, a computer science student focused on web
-development and cybersecurity.
-
-**Status:** a maintenance page is live while version 2 is being built.
-
-## Stack
-
-- Plain HTML5, CSS3 and vanilla JavaScript. No framework, no build step,
-  no dependency.
-- Hosted on GitHub Pages, served from the `main` branch.
-
-## Design
-
-- Palette: accent colours from [Catppuccin Mocha](https://catppuccin.com/palette)
-  on a dark background.
-- Typography: Tanker (headings), Satoshi (body) and a system monospace stack.
-  Font licences are kept next to the font files.
-
-## Security
-
-Everything is served from the same origin. The Content Security Policy is set
-with a `<meta>` tag on every page:
-
-```
-default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self';
-font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self';
-form-action 'none'
-```
-
-- No inline scripts or styles, no third-party scripts, fonts or trackers.
-- External links use `rel="noopener noreferrer"`.
-- Referrer policy: `strict-origin-when-cross-origin`.
-
-Limits: GitHub Pages does not allow custom HTTP headers, so protections that
-need a header (for example `frame-ancestors` or HSTS preload) cannot be set
-from this repository.
-
-## Structure
-
-```
-.
-├── index.html       Home page
-├── 404.html         Error page (absolute paths, works at any URL depth)
-├── style.css        Styles
-├── script.js        Behaviour (added with v2)
-├── asset/
-│   ├── img/         Images (WebP, lowercase names)
-│   └── font/        Fonts (woff2) and their licences (added with v2)
-├── .nojekyll        Disables Jekyll processing on GitHub Pages
-├── .gitignore
-├── LICENSE
-└── README.md
-```
-
-## Run locally
-
-```bash
-python3 -m http.server 8000
-```
-
-Then open <http://localhost:8000>.
+- Hosted on GitHub Pages (`main` branch, static root with `.nojekyll`).
+- Strict `Content-Security-Policy` enforced via `<meta>` tag (`default-src 'self'`, `connect-src 'none'`, `object-src 'none'`, `form-action 'none'`).
+- Note: GitHub Pages does not support custom HTTP response headers (such as `frame-ancestors` or HSTS `preload` directives) from static repositories.
+- All external links use `rel="noopener noreferrer"`, and project images are stripped of EXIF metadata.
 
 ## License
 
-Source code (`*.html`, `*.css`, `*.js`) is under the MIT License. Personal
-content and images (`/asset/img/`, texts) are All Rights Reserved. Fonts keep
-their own licences. See [LICENSE](LICENSE).
-
-## Contact
-
-[github.com/Mish4ry](https://github.com/Mish4ry)
+- **Source code** (`*.html`, `*.css`, `*.js`): [MIT License](LICENSE).
+- **Personal content & media** (`asset/img/`): All Rights Reserved — Misha, 2026.
+- **Fonts** (`asset/font/`): Distributed under their respective Fontshare Free Licenses (`satoshi-ffl.txt`, `tanker-ffl.txt`).
