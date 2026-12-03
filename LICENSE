@@ -1,0 +1,52 @@
+Licensing of this repository
+Copyright (c) 2026 Misha
+
+This repository uses different licences depending on the type of file.
+
+
+1. SOURCE CODE - MIT License
+----------------------------
+
+Applies to: *.html (markup and structure only), *.css, *.js
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+
+2. PERSONAL CONTENT AND ASSETS - All Rights Reserved
+----------------------------------------------------
+
+Applies to:
+  - everything in /asset/img/ (photos, screenshots, logos, illustrations);
+  - all written text, project descriptions and personal information in this
+    repository, including the text inside the HTML files and README.md.
+
+Copyright (c) 2026 Misha. All rights reserved.
+
+No part of this content may be copied, modified, redistributed or used,
+in whole or in part, without prior written permission from the author.
+
+Nothing in this section limits the rights that GitHub's Terms of Service
+grant to other users, such as viewing and forking a public repository.
+
+
+3. THIRD-PARTY FILES
+--------------------
+
+Fonts in /asset/font/ are not covered by sections 1 or 2. They remain under
+their own licences, included next to the font files.
