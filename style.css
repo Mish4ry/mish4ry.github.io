@@ -110,7 +110,7 @@ a:hover {
 
 .nav-inner {
   display: flex;
-  align-items: left;
+  align-items: center;
   justify-content: space-between;
   min-height: 64px;
 }
