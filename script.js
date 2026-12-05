@@ -24,3 +24,11 @@ if (toggleBtn && navMenu) {
     }
   });
 }
+
+if ("serviceWorker" in navigator) {
+  window.addEventListener("load", () => {
+    navigator.serviceWorker
+      .register("dino/sw.js", { scope: "dino/" })
+      .catch(() => {});
+  });
+}

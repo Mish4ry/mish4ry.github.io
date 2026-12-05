@@ -1,41 +1,39 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Page not found - Misha</title>
-
-    <meta name="description" content="This page does not exist." />
-    <meta name="robots" content="noindex" />
-    <meta name="referrer" content="strict-origin-when-cross-origin" />
-    <meta
-      http-equiv="Content-Security-Policy"
-      content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'"
-    />
-    <link rel="stylesheet" href="/style.css" />
-    <link rel="icon" type="image/svg+xml" href="/asset/img/favicon.svg" />
-  </head>
-
-  <body>
-    <nav class="navbar" aria-label="Main">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+  <title>Page not found - Misha</title>
+  <meta name="description" content="This page does not exist.">
+  <meta name="robots" content="noindex">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta name="theme-color" content="#121217">
+  <link rel="icon" type="image/svg+xml" href="/asset/img/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-inner">
       <a class="brand" href="/">Misha</a>
-    </nav>
+    </div>
+  </header>
 
-    <header>
-      <div class="hero-text">
-        <h1 class="hero-title">Page not found.</h1>
-        <p class="lead">
-          The address is wrong, or the page has moved. Start again from the
-          home page.
-        </p>
-        <div class="hero-actions">
-          <a href="/" class="btn primary">Back to home</a>
-        </div>
+  <main id="main">
+    <section class="hero container" aria-labelledby="hero-heading">
+      <p class="eyebrow">Error 404</p>
+      <h1 id="hero-heading" class="hero-title">Page not found.</h1>
+      <p class="hero-lead">The address is wrong, or the page has moved. Start again from the home page.</p>
+      <div class="cta-row">
+        <a href="/" class="btn btn-primary">Back to home</a>
       </div>
-    </header>
+    </section>
+  </main>
 
-    <footer>
+  <footer class="site-footer">
+    <div class="container footer-inner">
       <p>Misha, 2026</p>
-    </footer>
-  </body>
+    </div>
+  </footer>
+</body>
 </html>

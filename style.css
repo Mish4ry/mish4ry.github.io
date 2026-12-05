@@ -98,7 +98,6 @@ a:hover {
   padding-inline: 1.25rem;
 }
 
-/* Header & Navigation */
 .site-header {
   position: sticky;
   top: 0;
@@ -203,7 +202,6 @@ a:hover {
   transform: rotate(-45deg);
 }
 
-/* Hero */
 .hero {
   padding-block: 4.5rem 3.5rem;
   border-bottom: 1px solid var(--border);
@@ -241,8 +239,8 @@ a:hover {
 
 .btn {
   display: inline-flex;
-  align-items: left;
-  justify-content: left;
+  align-items: center;
+  justify-content: center;
   min-height: 44px;
   padding: 0.65rem 1.3rem;
   border-radius: 8px;
@@ -277,7 +275,6 @@ a:hover {
   border-color: var(--blue);
 }
 
-/* Sections */
 .section {
   padding-block: 3.5rem;
   border-bottom: 1px solid var(--border);
@@ -302,7 +299,6 @@ a:hover {
   font-size: 0.98rem;
 }
 
-/* Projects Grid */
 .projects-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
@@ -435,12 +431,13 @@ a:hover {
   text-decoration: underline;
 }
 
-/* Skills */
 .legend {
   display: flex;
   flex-wrap: wrap;
   gap: 1rem 1.75rem;
-  margin-bottom: 1.5rem;
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
   font-size: 0.88rem;
   color: var(--text-muted);
 }
@@ -475,6 +472,9 @@ a:hover {
 
 .skill-box {
   padding: 1.25rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
 }
 
 .skill-box h3 {
@@ -513,7 +513,14 @@ a:hover {
   flex-shrink: 0;
 }
 
-/* About */
+.skill-item.is-solid::before {
+  background: var(--green);
+}
+
+.skill-item.is-learning::before {
+  background: var(--yellow);
+}
+
 .about-prose {
   max-width: 68ch;
   display: flex;
@@ -527,7 +534,6 @@ a:hover {
   margin: 0;
 }
 
-/* Contact */
 .contact-card {
   background: var(--surface);
   border: 1px solid var(--border);
@@ -539,7 +545,6 @@ a:hover {
   margin-top: 1.5rem;
 }
 
-/* Footer */
 .site-footer {
   margin-top: auto;
   padding-block: 1.75rem;
@@ -559,7 +564,6 @@ a:hover {
   margin: 0;
 }
 
-/* Mobile Nav */
 @media (max-width: 640px) {
   .nav-toggle {
     display: inline-flex;
